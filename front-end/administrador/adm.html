@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página Admin</title>
+  <link rel="stylesheet" href="adm.css">
+</head>
+
+<body>
+
+<div id="root">
+  <div id="main">
+    <h1>Painel Administrador-Ordem de Serviço</h1>
+    <form id="formulario">
+  <input type="text" id="id_maquina"placeholder="Nome da Máquina"required>
+ <input type="date" id="data_abertura" required>
+ <input type="text" id="descricao_problema" placeholder="Descrição do problema"required>
+ <input type="text" id="status"placeholder="Status da ordem"required>
+
+
+<button type="submit">Cadastrar</button>
+    </form>
+    <div id="ordensServico"></div>
+  </div>
+</div>
+<script src="adm.js"></script>
+</body>
+</html>
